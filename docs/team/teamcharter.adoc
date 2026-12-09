@@ -1,5 +1,5 @@
 = Teamcharta: {project-name}
-Joud Khatib <s88435@htw-dresden.de>; Franz Borrmann<s89416@htw-dresden.de>; Moritz Kretschmer <s88992@htw-dresden.de>; Jonas Schletze<s88957@htw-dresden.de>; Fatemeh Pak Cheshm <s88161@htw-dresden.de>
+ Franz Borrmann<s89416@htw-dresden.de>; Moritz Kretschmer <s88992@htw-dresden.de>; Jonas Schletze<s88957@htw-dresden.de>
 {localdatetime}
 include::../_includes/default-attributes.inc.adoc[]
 :version: 1.0
@@ -29,7 +29,7 @@ Für Hochschulen, die einen Ausliehservice für ihr Inventar anbieten möchten, 
 | 
 
 | Entwickler:innen
-| Franz Borrmann; Moritz Kretschmer; Joud Khatib; Fatemeh Pak Cheshm
+| Franz Borrmann; Moritz Kretschmer
 
 
 | Stakeholder (Hauptansprechpartner)
